@@ -1,6 +1,7 @@
 # Installing/Updating
 
 - [How to install](#install)
+- [How to update](#update)
 
 ## How to install <a name="install"></a>
 From your phone:
